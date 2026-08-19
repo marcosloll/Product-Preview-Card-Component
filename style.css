@@ -116,6 +116,11 @@ body {
   display: flex;
 }
 
+.attribution a {
+  color: hsl(228, 45%, 44%);
+  margin-left: 5px;
+}
+
 @media (max-width: 767px) {
   .product-card {
     flex-direction: column;
@@ -146,6 +151,4 @@ body {
   .product-pricing {
     margin-bottom: 16px;
   }
-
- 
 }
